@@ -1,0 +1,5 @@
+# Python bytecode
+__pycache__/
+
+# User-generated database file
+inventory.db
